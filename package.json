@@ -1,0 +1,10 @@
+{
+  "name": "face-liveness-web-demo",
+  "version": "0.1.0",
+  "description": "Face liveness detection web demo with a key-safe proxy to the FaceOnLive Identity Hub",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js", "test": "node --test test/" },
+  "license": "MIT"
+}

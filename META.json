@@ -1,0 +1,21 @@
+{
+  "description": "Face liveness detection web demo: browser camera capture and a key-safe Node proxy to the FaceOnLive liveness API. Zero dependencies.",
+  "topics": [
+    "face-liveness-detection",
+    "liveness-detection",
+    "anti-spoofing",
+    "web",
+    "javascript",
+    "nodejs",
+    "getusermedia",
+    "webcam",
+    "selfie",
+    "kyc",
+    "ekyc",
+    "presentation-attack-detection",
+    "face-recognition",
+    "sample-app",
+    "faceonlive"
+  ],
+  "homepage": "https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=repo&utm_campaign=Face-Liveness-Detection-SDK-Web#fl-linux"
+}

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Face liveness detection demo</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Face liveness detection demo</h1>
+<p>Use your camera or upload a photo. The server checks whether it shows a live person or a spoof (print, screen).</p>
+<video id="cam" autoplay playsinline muted hidden></video>
+<div class="row">
+  <button id="start" type="button">Use camera</button>
+  <button id="snap" type="button" hidden>Take photo and check</button>
+  <label class="file">Upload a photo<input id="file" type="file" accept="image/*"></label>
+</div>
+<p id="out" role="status"></p>
+</main><script src="app.js"></script></body></html>
